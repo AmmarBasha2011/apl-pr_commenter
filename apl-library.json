@@ -1,20 +1,20 @@
 {
-  "name": "pr_commenter",
-  "package": "pr-commenter",
-  "version": "1.0.0",
-  "title": "مكتبة pr_commenter — مكتبة pr_commenter للغة APL للغة APL",
-  "description": "مكتبة pr_commenter للغة APL. كلمات عربية للغة APL تلف حزمة pr_commenter.",
-  "entry": "pr_commenter_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pr-commenter"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pr_commenter"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pr_commenter"
+ "name": "pr_commenter",
+ "package": "pr-commenter",
+ "version": "1.0.0",
+ "title": "مكتبة pr_commenter للغة APL",
+ "description": "مكتبة pr_commenter للغة APL. كلمات عربية للغة APL تلف حزمة pr_commenter.",
+ "entry": "pr_commenter_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pr-commenter"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pr_commenter"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pr_commenter"
 }
